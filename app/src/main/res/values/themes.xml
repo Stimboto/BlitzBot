@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- App theme -->
+    <style name="Theme.BlitzBot" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/blueDark</item>
+    </style>
+
+    <!-- Splash Screen theme -->
+    <style name="Theme.Splash" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/blueDark</item>
+    </style>
+    <!-- Optional: Splash screen animation -->
+    <style name="SplashAnimation">
+        <item name="android:windowEnterAnimation">@anim/splash_enter</item>
+        <item name="android:windowExitAnimation">@anim/splash_exit</item>
+    </style>
+
+</resources>
